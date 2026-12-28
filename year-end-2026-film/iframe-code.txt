@@ -1,0 +1,1 @@
+<div style="position:relative;width:100%;padding-top:56.25%;overflow:hidden;"><iframe src="https://asiae-visual-news.github.io/year-end-2026-film/" title="2026년 연말 비주얼뉴스" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" scrolling="no" allow="fullscreen" allowfullscreen></iframe></div>
