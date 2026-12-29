@@ -17,8 +17,8 @@
   video.setAttribute('playsinline','');
   video.setAttribute('webkit-playsinline','');
   video.style.cssText='display:block;width:100%;height:100%;object-fit:contain;background:#000;border:0;max-width:100%;margin:0;';
-  video.poster=new URL('poster.jpg',base).href;
-  video.src=new URL('film.mp4',base).href;
+  video.poster=new URL('poster.jpg?v=4',base).href;
+  video.src=new URL('film.mp4?v=4',base).href;
   var fallback=document.createElement('a');
   fallback.href=video.src;
   fallback.target='_blank';
